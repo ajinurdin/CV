@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Nurdin, S.Kom., Gr. - Creative Director</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f4f7f4;
+            color: #1a2e1a;
+            line-height: 1.4;
+        }
+
+        .header-bg {
+            background-color: #1e3a1a;
+            color: white;
+        }
+
+        .section-title {
+            position: relative;
+            padding-bottom: 0.3rem;
+            margin-bottom: 0.8rem;
+            color: #2d5a27;
+            font-weight: 800;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 30px;
+            height: 3px;
+            background: #4caf50;
+            border-radius: 2px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        .skill-tag {
+            background: #f0f7f0;
+            color: #2d5a27;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            border: 1px solid #dceada;
+            display: inline-block;
+        }
+
+        .timeline-dot {
+            width: 7px;
+            height: 7px;
+            background: #4caf50;
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 2px #4caf50;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+                font-size: 9.5pt;
+            }
+            .no-print { display: none; }
+            .card { 
+                box-shadow: none; 
+                border: none;
+                border-radius: 0;
+            }
+            .header-bg {
+                padding: 1.5rem !important;
+            }
+            main, aside {
+                padding: 1.5rem !important;
+            }
+            .section-title {
+                margin-bottom: 0.5rem !important;
+            }
+            .space-y-8 > :not([hidden]) ~ :not([hidden]),
+            .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+                margin-top: 0.75rem !important;
+            }
+            .grid-cols-3 {
+                gap: 0.25rem !important;
+            }
+            /* Memaksa agar konten tidak terpotong ke halaman 2 */
+            .max-w-5xl {
+                max-width: 100% !important;
+                width: 100% !important;
+            }
+        }
+    </style>
+</head>
+<body class="md:p-4 lg:p-6">
+
+    <div class="max-w-5xl mx-auto overflow-hidden card border-none shadow-2xl">
+        
+        <!-- HEADER SECTION: Padat & Efisien -->
+        <header class="header-bg p-5 md:p-6 flex flex-col md:flex-row items-center gap-6">
+            <div class="flex-shrink-0">
+                <img src="https://res.cloudinary.com/dww3gzopb/image/upload/v1769847657/IMG_0104_jtloxl.jpg" 
+                     alt="Nurdin Profile" 
+                     class="max-h-[160px] w-auto rounded-lg shadow-lg border-2 border-green-700/50">
+            </div>
+
+            <div class="flex-grow text-center md:text-left space-y-2">
+                <div>
+                    <h1 class="text-xl md:text-2xl font-extrabold tracking-tight">NURDIN, S.Kom., Gr.</h1>
+                    <p class="text-green-400 font-bold uppercase text-[10px] tracking-widest mt-1">
+                        Creative Director | Multimedia Expert | Founder LMC
+                    </p>
+                </div>
+
+                <p class="text-[11px] text-gray-300 max-w-2xl leading-relaxed italic">
+                    Creative Director dengan latar belakang S1 Informatika. Spesialis produksi visual, tata kelola pendidikan IT, dan sistem multimedia. Founder Letris Media Creative (LMC).
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-1 gap-x-4 text-[11px]">
+                    <div class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fas fa-phone text-green-400"></i>
+                        <span>081385863774</span>
+                    </div>
+                    <div class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fas fa-envelope text-green-400"></i>
+                        <span class="break-all">adji.nurdin@gmail.com</span>
+                    </div>
+                    <div class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fab fa-instagram text-green-400"></i>
+                        <span>@ajinurdin_</span>
+                    </div>
+                    <div class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fas fa-map-marker-alt text-green-400"></i>
+                        <span>Sawangan, Depok, Jawa Barat</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- BODY CONTENT -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 bg-white">
+            
+            <!-- Main Area -->
+            <main class="lg:col-span-8 p-5 md:p-7 space-y-6">
+                
+                <section>
+                    <h2 class="section-title">Pengalaman Kerja & Bisnis</h2>
+                    <div class="space-y-5 relative">
+                        <div class="absolute left-1 top-2 bottom-2 w-0.5 bg-green-50"></div>
+
+                        <div class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 timeline-dot rounded-full"></div>
+                            <div class="flex justify-between items-start mb-0.5">
+                                <h3 class="font-bold text-gray-800 text-sm">Founder & Creative Director</h3>
+                                <span class="text-[9px] font-bold text-green-700">2023 - Sekarang</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-[10px] uppercase mb-0.5">Letris Media Creative (LMC)</p>
+                            <p class="text-[10px] text-gray-600 leading-tight">Produksi konten (Foto, Video, Streaming) dan sistem Photobooth otomatis berbasis teknologi.</p>
+                        </div>
+
+                        <div class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 timeline-dot rounded-full"></div>
+                            <div class="flex justify-between items-start mb-0.5">
+                                <h3 class="font-bold text-gray-800 text-sm">Kepala Program Studi IT</h3>
+                                <span class="text-[9px] font-bold text-gray-400">2022 - Sekarang</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-[10px] uppercase mb-0.5">SMK Letris Indonesia 2 Pamulang</p>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-1.5 mt-1">
+                                <div class="p-1.5 bg-gray-50 rounded border border-gray-100">
+                                    <p class="font-bold text-green-800 text-[8px] uppercase mb-0.5">DKV</p>
+                                    <p class="text-[8px] text-gray-500 leading-none">Grafis, Foto, Video & Film.</p>
+                                </div>
+                                <div class="p-1.5 bg-gray-50 rounded border border-gray-100">
+                                    <p class="font-bold text-green-800 text-[8px] uppercase mb-0.5">TKJ</p>
+                                    <p class="text-[8px] text-gray-500 leading-none">Server & Jaringan.</p>
+                                </div>
+                                <div class="p-1.5 bg-gray-50 rounded border border-gray-100">
+                                    <p class="font-bold text-green-800 text-[8px] uppercase mb-0.5">RPL</p>
+                                    <p class="text-[8px] text-gray-500 leading-none">Software & UI/UX.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 timeline-dot rounded-full"></div>
+                            <div class="flex justify-between items-start mb-0.5">
+                                <h3 class="font-bold text-gray-800 text-sm">Guru Produktif IT</h3>
+                                <span class="text-[9px] font-bold text-gray-400">2020 - Sekarang</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-[10px] uppercase mb-0.5">SMK Letris Indonesia 2 Pamulang</p>
+                            <p class="text-[10px] text-gray-600 leading-tight">Mengajar DKV, TKJ, dan RPL berbasis industri kreatif.</p>
+                        </div>
+
+                        <div class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 timeline-dot rounded-full"></div>
+                            <div class="flex justify-between items-start mb-0.5 text-xs">
+                                <h3 class="font-bold text-gray-800">Freelance Event Production</h3>
+                                <span class="text-[9px] font-bold text-gray-400">2018 - 2019</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-[10px] mb-0.5 uppercase">Radio Ardan Bandung</p>
+                            <p class="text-[9px] text-gray-500 italic">Daihatsu Master 2018 & HUT Dana HI.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="section-title">Organisasi</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-y-1 gap-x-2 text-[10px] text-gray-600">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Ketua Angkatan Informatika ISTN</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Kru & Operator UKM Radio Sintesa ISTN</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Sekretaris & Bendahara Himpunan Informatika</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Ketua Paskibra SMKN 2 Depok</div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="lg:col-span-4 bg-gray-50 p-5 md:p-7 space-y-6 border-l border-gray-100">
+                
+                <section>
+                    <h2 class="section-title">Pendidikan</h2>
+                    <div class="space-y-3">
+                        <div class="border-b pb-2 last:border-0">
+                            <h4 class="font-bold text-gray-800 text-[10px] uppercase">PPG Informatika (Gr)</h4>
+                            <p class="text-[10px] text-green-700 font-bold">Universitas Negeri Malang</p>
+                            <p class="text-[8px] text-gray-500 italic">Lulus 2025 | Pendidikan Profesi Guru</p>
+                        </div>
+                        <div class="border-b pb-2 last:border-0">
+                            <h4 class="font-bold text-gray-800 text-[10px] uppercase">S1 - Informatika (S.Kom)</h4>
+                            <p class="text-[10px] text-green-700 font-bold">ISTN Jakarta</p>
+                            <p class="text-[8px] text-gray-500 italic">Lulus 2021 | IPK 3,67 | Sekuriti Jaringan</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-[10px] uppercase">SMKN 2 Depok</h4>
+                            <p class="text-[10px] text-green-700 font-bold">Teknik Listrik (2017)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="section-title">Sertifikasi</h2>
+                    <div class="flex flex-wrap gap-1">
+                        <span class="skill-tag">Koding & Kecerdasan Artfisial - UMJ (2025)</span>
+                        <span class="skill-tag">Koding & Kecerdasan Artfisial - Kemendikdasmen (2025)</span>
+                        <span class="skill-tag">Sertfikasi Content Creator Dispora Jabar (2025)</span>
+                        <span class="skill-tag">Sertfikasi Graphic Design Dispora Jabar (2025)</span>
+                        <span class="skill-tag">BNSP Motion Graphics (2022)</span>
+                        <span class="skill-tag">Video Fundamental (2023)</span>
+                        <span class="skill-tag">Microsoft Office Specialist 2016 (2022)</span>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="section-title">Keahlian</h2>
+                    <div class="space-y-2">
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Photography</span>
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Videography</span>
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Live Streaming</span>
+			    <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Content Creator</span>
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">UI/UX Figma</span>
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">vMix/OBS</span>
+                            <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Network Security</span>
+			    <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Microsoft Office</span>
+			    <span class="bg-white border px-1.5 py-0.5 rounded text-[8px] font-bold">Desain Grafis</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="no-print pt-2">
+                    <button onclick="window.print()" class="w-full bg-green-700 hover:bg-green-800 text-white font-bold py-2 rounded-lg shadow-md transition-all flex items-center justify-center gap-2 text-[10px]">
+                        <i class="fas fa-print"></i> CETAK 1 HALAMAN
+                    </button>
+                </section>
+            </aside>
+        </div>
+    </div>
+
+</body>
+</html>
